@@ -1,0 +1,48 @@
+{
+  "ciudades": [
+    {
+      "id": "1",
+      "ciudad": "Bucaramanga"
+    },
+    {
+      "id": "2",
+      "ciudad": "Pereira"
+    },
+    {
+      "id": "3",
+      "ciudad": "Cali"
+    }
+  ],
+  "generos": [
+    {
+      "id": "1",
+      "genero": "M"
+    },
+    {
+      "id": "2",
+      "genero": "F"
+    },
+    {
+      "id": "3",
+      "genero": "Otro"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "d552",
+      "documento": "100258963",
+      "nombre": "eduard",
+      "genero_id": 1,
+      "ciudad_id": 2,
+      "correo": "edmantilla@gmail"
+    },
+    {
+      "id": "b7d7",
+      "documento": "100487958",
+      "nombre": "asdasd",
+      "genero_id": 1,
+      "ciudad_id": 3,
+      "correo": "andreu@lpz"
+    }
+  ]
+}
